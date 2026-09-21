@@ -527,7 +527,7 @@ const MAPTERHORN_ATTRIBUTION =
 // attribution strings rather than showing it twice.
 const MAPTOOLKIT_COPYRIGHT_ATTRIBUTION =
   '<a href="https://www.maptoolkit.com/copyright/" target="_blank" rel="noopener noreferrer">&copy; Maptoolkit</a> ' +
-  '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">&copy; Openstreetmap</a>';
+  '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">&copy; Openstreetmap contributors</a>';
 
 // Self-hosted (assets/img/maptoolkit-logo.png, at Maurizio's request rather
 // than hotlinking maptoolkit.org - matches this project's existing
